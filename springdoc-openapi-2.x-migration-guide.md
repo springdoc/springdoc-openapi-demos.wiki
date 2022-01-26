@@ -45,7 +45,7 @@ The following modules are not anymore needed and can be removed:
 - `springdoc-openapi-webmvc-core`
 - `springdoc-openapi-webflux-core`
 - `springdoc-openapi-hateoas`
-- `springdoc-openapi-security`
+- `springdoc-openapi-groovy`
 
 Replace `springdoc-openapi-ui` by `springdoc-openapi-starter-webmvc-ui`
 
