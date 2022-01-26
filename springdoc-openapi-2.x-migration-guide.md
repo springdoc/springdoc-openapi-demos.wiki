@@ -22,5 +22,5 @@ infos | Properties to describe the contact person for an OpenAPI definition
 infos | Properties to describe the license for an OpenAPI definition
 
 # Known limitations:
-spring-native is not yet supported for Java 17,and compatibility with spring-boot 3.0.0-M1
+`spring-native` is not yet supported for `Java 17` and compatibility with `spring-boot 3.0.0-M1`.
 
