@@ -10,7 +10,7 @@
 ## Java 17
 
 ## Gradle
-You need Gradle 7.2 or later to use it with Java 17. If you can't upgrade you can use https://docs.gradle.org/current/userguide/toolchains.html[Gradle's toolchain support] to build your project with Java 17.
+You need Gradle 7.2 or later to use it with Java 17. If you can't upgrade you can use [Gradle Toolchain support](https://docs.gradle.org/current/userguide/toolchains.html) to build your project with Java 17.
 
 # Main packages changes:
 
