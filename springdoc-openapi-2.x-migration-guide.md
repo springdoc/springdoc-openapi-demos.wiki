@@ -35,8 +35,10 @@ springdoc-openapi-v1 | springdoc-openapi-v2
 --- | ---
 `org.springdoc.core.SpringDocUtils` | `org.springdoc.core.utils.SpringDocUtils`
 `org.springdoc.api.annotations.ParameterObject` | `org.springdoc.core.annotations.ParameterObject`
-infos | Properties to describe the contact person for an OpenAPI definition
-infos | Properties to describe the license for an OpenAPI definition
+`org.springdoc.core.GroupedOpenApi` | `org.springdoc.core.models.GroupedOpenApi`
+`org.springdoc.core.customizers.OpenApiCustomiser` | `org.springdoc.core.customizers.OpenApiCustomizer`
+`org.springdoc.core.Constants` | `org.springdoc.core.utils.Constants`
+`org.springdoc.core.SwaggerUiConfigParameters` | `org.springdoc.core.properties.SwaggerUiConfigParameters`
 
 # TIPs for the migration
 The following modules are not anymore needed and can be removed:
