@@ -54,5 +54,5 @@ Replace `springdoc-openapi-ui` by `springdoc-openapi-starter-webmvc-ui`
 Replace `springdoc-openapi-webflux-ui` by `springdoc-openapi-starter-webflux-ui`
 
 ## Known limitations
-`spring-native` is not yet supported for `Java 17` and compatibility with `spring-boot 3.0.0-M1`.
+`spring-native` does not yet fully supports `spring-boot 3` and `Java 17`.
 
