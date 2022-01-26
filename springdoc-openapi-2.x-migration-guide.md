@@ -1,18 +1,35 @@
-# What's new:
-- Add support for Jakarta EE
-- Add support for Spring-Boot 3
-- Single purpose module: which allows you to cover:  `spring-boot-starter-actuator`, `spring-cloud-function-web`, `therapi-runtime-javadoc`, `spring-security-web`, `spring-security-config`, `jackson-module-kotlin`
-
-
+# What's new?
+- Support for Jakarta EE
+- Support Spring-Boot 3
 
 # Requirements
+- Java 17
 
-## Java 17
+# Modules changes
 
-## Gradle
-You need Gradle 7.2 or later to use it with Java 17. If you can't upgrade you can use [Gradle Toolchain support](https://docs.gradle.org/current/userguide/toolchains.html) to build your project with Java 17.
+- All the modules have been renmaed
+- `springdoc-openapi-starter-common` integrates many spring modules support in order to hide the maximum of complexity. 
+- It allows out of the box, the support of: `Actuator` / `Spring Cloud Function` / `Spring Data Rest`/ `Spring Native`/ `Spring Hateoas` / `Spring Securtiy` / `Kotlin`/ `Javadoc` 
 
-# Main packages changes:
+The following table describes the main modules changes:
+
+springdoc-openapi-v1 | springdoc-openapi-v2 | Description
+--- | --- | ---
+`springdoc-openapi-common` |`springdoc-openapi-starter-common`  | Includes foundation `springdoc-openapi` features
+`springdoc-openapi-data-rest` | `springdoc-openapi-starter-common` | For Spring Data Rest support
+`springdoc-openapi-groovy` | `springdoc-openapi-starter-common` | For Groovy support
+`springdoc-openapi-hateoas` | `springdoc-openapi-starter-common` | For Spring Hateoas support
+`springdoc-openapi-javadoc` | `springdoc-openapi-starter-common` | For Javadoc support
+`springdoc-openapi-kotlin`| `springdoc-openapi-starter-common` | For Kotlin support
+`springdoc-openapi-native` | `springdoc-openapi-starter-common` | For Spring Native support
+`springdoc-openapi-security` | `springdoc-openapi-starter-common` | For Spring Security support
+`springdoc-openapi-webmvc-core`| `springdoc-openapi-starter-webmvc-api` | For Spring WebMvc support
+`springdoc-openapi-webflux-core` | `springdoc-openapi-starter-webflux-api` | For Spring WebFlux support
+`springdoc-openapi-ui` | `springdoc-openapi-starter-webmvc-ui` | For using the Swagger-UI in a Spring WebMvc context
+`springdoc-openapi-webflux-ui` | `springdoc-openapi-starter-webflux-ui` | For using the Swagger-UI in a Spring WebFlux context
+
+
+# Important classes/annotations changes
 
 springdoc-openapi-v1 | springdoc-openapi-v2
 --- | ---
