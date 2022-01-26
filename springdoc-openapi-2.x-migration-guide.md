@@ -48,6 +48,7 @@ The following modules are not anymore needed and can be removed:
 - `springdoc-openapi-security`
 
 Replace `springdoc-openapi-ui` by `springdoc-openapi-starter-webmvc-ui`
+
 Replace `springdoc-openapi-webflux-ui` by `springdoc-openapi-starter-webflux-ui`
 
 # Known limitations:
