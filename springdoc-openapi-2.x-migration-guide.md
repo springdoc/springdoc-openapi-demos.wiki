@@ -38,7 +38,7 @@ infos | Info metadata for an OpenAPI definition
 infos | Properties to describe the contact person for an OpenAPI definition
 infos | Properties to describe the license for an OpenAPI definition
 
-# TIPs for the migration:
+# TIPs for the migration
 The following modules are not anymore needed and can be removed:
 - `springdoc-openapi-data-rest`
 - `springdoc-openapi-security`
@@ -51,6 +51,6 @@ Replace `springdoc-openapi-ui` by `springdoc-openapi-starter-webmvc-ui`
 
 Replace `springdoc-openapi-webflux-ui` by `springdoc-openapi-starter-webflux-ui`
 
-# Known limitations:
+# Known limitations
 `spring-native` is not yet supported for `Java 17` and compatibility with `spring-boot 3.0.0-M1`.
 
