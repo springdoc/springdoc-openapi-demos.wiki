@@ -33,8 +33,8 @@ springdoc-openapi-v1 | springdoc-openapi-v2 | Description
 
 springdoc-openapi-v1 | springdoc-openapi-v2
 --- | ---
-infos | General metadata for an OpenAPI definition
-infos | Info metadata for an OpenAPI definition
+`org.springdoc.core.SpringDocUtils` | `org.springdoc.core.utils.SpringDocUtils`
+`org.springdoc.api.annotations.ParameterObject` | `org.springdoc.core.annotations.ParameterObject`
 infos | Properties to describe the contact person for an OpenAPI definition
 infos | Properties to describe the license for an OpenAPI definition
 
