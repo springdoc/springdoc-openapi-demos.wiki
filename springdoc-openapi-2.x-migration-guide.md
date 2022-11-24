@@ -7,7 +7,7 @@
 
 ## Modules changes
 
-- All the modules have been renmaed
+- All the modules have been renamed
 - `springdoc-openapi-starter-common` integrates many spring modules support in order to hide the maximum of complexity. 
 - It allows the support out of the box for `Actuator` / `Spring Cloud Function` / `Spring Data Rest`/ `Spring Native`/ `Spring Hateoas` / `Spring Securtiy` / `Kotlin`/ `Javadoc` 
 
