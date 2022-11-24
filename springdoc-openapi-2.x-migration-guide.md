@@ -50,9 +50,7 @@ The following modules are not anymore needed and can be removed:
 - `springdoc-openapi-groovy`
 
 Replace `springdoc-openapi-ui` by `springdoc-openapi-starter-webmvc-ui`
-
 Replace `springdoc-openapi-webflux-ui` by `springdoc-openapi-starter-webflux-ui`
 
-## Known limitations
-`spring-native` does not yet fully supports `spring-boot 3` and `Java 17`.
+
 
